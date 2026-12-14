@@ -41,3 +41,4 @@ backend/static/audio/**/*.mp3
 Thumbs.db
 .vscode/
 .idea/
+/portfolio
